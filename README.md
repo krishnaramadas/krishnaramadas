@@ -17,8 +17,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🏆 **[Nanna Tax Elli?](https://github.com/krishnaramadas/namma_tax_elli)** | Civic budget-transparency AI agent that answers "where does my tax money go?" for Bengaluru citizens. **1st prize, Build with IBM Bob hackathon (Nov 2026)**, built with my team. Now rebuilding v2 on real public budget data. **[▶ Live demo](https://nanna-tax-elli.onrender.com/)** | GenAI agent, deployed on Render |
-| 🎯 **[ExamForge](https://krishnaramadas.github.io/ExamForge)** | AI study and mock-exam coach for certification prep. Live in the browser, no sign-up. | JavaScript, LLM, GitHub Pages |
+| 🏆 **[Nanna Tax Elli?](https://github.com/krishnaramadas/namma_tax_elli)** | Civic budget-transparency AI agent that answers "where does my tax money go?" for Bengaluru citizens. **1st prize, Build with IBM Bob hackathon (Nov 2026)**, built with my team. Now rebuilding v2 on real public budget data. **[▶ Live demo](https://nanna-tax-elli.onrender.com/)** *(may take ~30s to wake up)* | GenAI agent, deployed on Render |
+| 🎯 **[ExamForge](https://krishnaramadas.github.io/ExamForge)** | AI study and mock-exam coach for certification prep. Live in the browser, no sign-up. | LLM, GitHub Pages · built with AI-assisted coding |
 | 🎓 **[IITM Capstone Project](https://github.com/krishnaramadas/IITM_Capstone_Project)** | Capstone from my PG Diploma in Advanced ML &amp; Cloud Computing (IIT Madras). | Python, Jupyter |
 
 ## 💼 At work
@@ -36,7 +36,6 @@
 **Languages**<br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=databricks&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 
 **Data platforms**<br/>
 <img src="https://img.shields.io/badge/BigQuery-669DF6?style=flat-square&logo=googlebigquery&logoColor=white"/>
@@ -78,5 +77,3 @@
 ---
 
 <p align="center"><i>Open to Senior Data Engineer and AI Engineer roles in Bengaluru. Let's talk!</i></p>
-
-
