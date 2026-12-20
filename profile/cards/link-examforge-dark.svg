@@ -17,6 +17,6 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,monospace}
 
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 </style>
-<rect x="0.5" y="0.5" width="299" height="75" rx="16" fill="#0B1210" stroke="#1D2C26"/>
-<g class="pop" style="animation-delay:0.65s"><g transform="translate(74 23) scale(1.25)"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.8 6 3.8 9.5s-1.2 6.7-3.8 9.5c-2.6-2.8-3.8-6-3.8-9.5s1.2-6.7 3.8-9.5z" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="118" y="45" font-size="20" font-weight="700" fill="#ECF7F1">ExamForge</text></g>
+<rect x="0.5" y="0.5" width="299" height="75" rx="16" fill="#140A0B" stroke="#2E1A1C"/>
+<g class="pop" style="animation-delay:0.65s"><g transform="translate(74 23) scale(1.25)"><circle cx="12" cy="12" r="9.5" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.8 6 3.8 9.5s-1.2 6.7-3.8 9.5c-2.6-2.8-3.8-6-3.8-9.5s1.2-6.7 3.8-9.5z" fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g><text x="118" y="45" font-size="20" font-weight="700" fill="#FBF3EC">ExamForge</text></g>
 </svg>
