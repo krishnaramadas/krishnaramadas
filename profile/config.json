@@ -5,29 +5,92 @@
   "role": "Data Engineer building GenAI apps",
   "location": "Bengaluru, India",
   "about": [
-    { "message": "build: Nanna Tax Elli? v2 on real Bengaluru budget data", "date": "today" },
-    { "message": "ship: ExamForge v2.0, a study coach for 43 certifications", "date": "this month" },
-    { "message": "feat: OnHold, a Hinglish voice agent on the Gemini Live API", "date": "Dec 2026" },
-    { "message": "win: 1st prize at the Build with IBM Bob hackathon", "date": "Nov 2026" },
-    { "message": "init: first commit as a Data Engineer", "date": "2022" }
+    {
+      "message": "build: Nanna Tax Elli? v2 on real Bengaluru budget data",
+      "date": "today"
+    },
+    {
+      "message": "ship: ExamForge v2.0, a study coach for 43 certifications",
+      "date": "this month"
+    },
+    {
+      "message": "feat: OnHold, a Hinglish voice agent on the Gemini Live API",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "win: 1st prize at the Build with IBM Bob hackathon",
+      "date": "Nov 2026"
+    },
+    {
+      "message": "init: first commit as a Data Engineer",
+      "date": "2022"
+    }
   ],
   "stack": [
-    { "name": "Python", "icon": "python" },
-    { "name": "SQL", "icon": "database" },
-    { "name": "BigQuery", "icon": "googlebigquery" },
-    { "name": "Snowflake", "icon": "snowflake" },
-    { "name": "Airflow", "icon": "apacheairflow" },
-    { "name": "Google Cloud", "icon": "googlecloud" },
-    { "name": "Dataflow", "icon": "googledataflow" },
-    { "name": "Power BI", "icon": "chart" },
-    { "name": "Vertex AI", "icon": "sparkle" },
-    { "name": "Gemini", "icon": "googlegemini" },
-    { "name": "Claude", "icon": "claude" },
-    { "name": "FastAPI", "icon": "fastapi" },
-    { "name": "Streamlit", "icon": "streamlit" },
-    { "name": "GKE", "icon": "kubernetes" },
-    { "name": "Git", "icon": "git" },
-    { "name": "Jupyter", "icon": "jupyter" }
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "SQL",
+      "icon": "database"
+    },
+    {
+      "name": "BigQuery",
+      "icon": "googlebigquery"
+    },
+    {
+      "name": "Snowflake",
+      "icon": "snowflake"
+    },
+    {
+      "name": "Airflow",
+      "icon": "apacheairflow"
+    },
+    {
+      "name": "Google Cloud",
+      "icon": "googlecloud"
+    },
+    {
+      "name": "Dataflow",
+      "icon": "googledataflow"
+    },
+    {
+      "name": "Power BI",
+      "icon": "chart"
+    },
+    {
+      "name": "Vertex AI",
+      "icon": "sparkle"
+    },
+    {
+      "name": "Gemini",
+      "icon": "googlegemini"
+    },
+    {
+      "name": "Claude",
+      "icon": "claude"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Streamlit",
+      "icon": "streamlit"
+    },
+    {
+      "name": "GKE",
+      "icon": "kubernetes"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Jupyter",
+      "icon": "jupyter"
+    }
   ],
   "projects": [
     {
@@ -35,35 +98,66 @@
       "link": "https://github.com/krishnaramadas/namma_tax_elli",
       "description": "Ask where Bengaluru's tax money goes. 17,233 real ward work orders, cited answers. 1st prize, IBM Bob hackathon.",
       "language": "Python",
-      "tags": ["GenAI agent", "civic tech", "live app"]
+      "tags": [
+        "GenAI agent",
+        "civic tech",
+        "live app"
+      ]
     },
     {
       "name": "ExamForge",
       "link": "https://github.com/krishnaramadas/ExamForge",
       "description": "AI study coach for 43 certifications: curriculum, daily study plan, video lessons and mock exams.",
       "language": "JavaScript",
-      "tags": ["LLM", "GitHub Pages", "edtech"]
+      "tags": [
+        "LLM",
+        "GitHub Pages",
+        "edtech"
+      ]
     },
     {
       "name": "OnHold",
       "link": "https://github.com/krishnaramadas/OnHold",
       "description": "Say it in Hinglish and it makes the support call for you: IVR, hold music and all.",
       "language": "Python",
-      "tags": ["Gemini Live", "voice agent", "Cloud Run"]
+      "tags": [
+        "Gemini Live",
+        "voice agent",
+        "Cloud Run"
+      ]
     },
     {
       "name": "IITM Capstone",
       "link": "https://github.com/krishnaramadas/IITM_Capstone_Project",
       "description": "Capstone from my PG Diploma in Advanced Machine Learning & Cloud Computing, IIT Madras.",
       "language": "Jupyter Notebook",
-      "tags": ["machine learning", "Python"]
+      "tags": [
+        "machine learning",
+        "Python"
+      ]
     }
   ],
   "links": [
-    { "label": "GitHub", "icon": "github", "url": "https://github.com/krishnaramadas" },
-    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/krishna-ramadas-dataengineer" },
-    { "label": "Email", "icon": "gmail", "url": "mailto:krishnarajivnair@gmail.com" },
-    { "label": "ExamForge", "icon": "globe", "url": "https://krishnaramadas.github.io/ExamForge" }
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/krishnaramadas"
+    },
+    {
+      "label": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/krishna-ramadas-dataengineer"
+    },
+    {
+      "label": "Email",
+      "icon": "gmail",
+      "url": "mailto:krishnarajivnair@gmail.com"
+    },
+    {
+      "label": "ExamForge",
+      "icon": "globe",
+      "url": "https://krishnaramadas.github.io/ExamForge"
+    }
   ],
   "extras": {
     "awards": [
@@ -83,12 +177,30 @@
   },
   "colors": {
     "light": {
-      "card": "#F5FBF8", "border": "#D3E8DD", "text": "#0B1F17", "muted": "#5B7268",
-      "squares": ["#E3F1EA", "#A7E8C3", "#4FD08A", "#10B981", "#047857"]
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": [
+        "#F1E2DD",
+        "#F7C6BF",
+        "#F08A80",
+        "#E1141A",
+        "#9A0B10"
+      ]
     },
     "dark": {
-      "card": "#0B1210", "border": "#1D2C26", "text": "#ECF7F1", "muted": "#8FA79C",
-      "squares": ["#14201B", "#064E3B", "#047857", "#10B981", "#6EE7B7"]
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": [
+        "#24100F",
+        "#5A0D12",
+        "#9A1218",
+        "#E1141A",
+        "#FF5A5E"
+      ]
     }
   }
 }
